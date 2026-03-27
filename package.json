@@ -1,0 +1,37 @@
+{
+  "name": "feishu-openclaw-connect",
+  "version": "1.0.0",
+  "description": "将 OpenClaw AI 接入飞书的智能机器人",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "openclaw",
+    "ai",
+    "chatbot",
+    "飞书",
+    "机器人"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.28.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.18.2",
+    "lru-cache": "^10.2.0",
+    "pino": "^8.19.0",
+    "pino-pretty": "^11.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
